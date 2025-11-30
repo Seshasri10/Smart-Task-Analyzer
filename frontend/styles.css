@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.left, .right {
+    width: 50%;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    border: none;
+    color: white;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.high {
+    background: #ffcccc;
+}
+
+.medium {
+    background: #fff5cc;
+}
+
+.low {
+    background: #ccffcc;
+}
+
+.task-card {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
